@@ -1,0 +1,12 @@
+# This repository contains a prebuilt Vite/React site in `dist/` and no
+# package.json, so there is nothing for `npm run build` to run. Publish the
+# prebuilt output directly instead.
+[build]
+  command = "echo 'Using prebuilt dist/ directory; no build step required.'"
+  publish = "dist"
+
+# Single-page app fallback: serve index.html for paths that don't match a file.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
